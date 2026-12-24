@@ -2,6 +2,9 @@
 exomol.com: Description, maintenance,  issues, feature requests, scripts etc
 
 ## Updates: 
+- 24.12.2026: New rovibrational line lists for HOCl, 35 and 35 - unpublished - have been uploaded. The manuscript has been submitted to MNRAS.
+- 04.12.2026: New photodissociation cross sections for CN, photo-CN17, have been computed and uploaded. The manuscript is under review at MNRAS. 
+- 17.11.2026: An extended line list for SiH4 to 10000 cm-1, OY2T-10K, has been uploaded to exomol.com. The manuscript is under review. 
 - 26.09.2026: A new rovibronic line list for CO+ (12-16), three elecotronic states has been computed and now available.  
 - 14.09.2026: VoTe19 line list for radiactive H2O-19 is now available. 
 - 12.09.2026: TRINITY line lists for N2 are available (provisional before the publicaiton), ground elecotronic state, quadruple, 3 isotopologues.
